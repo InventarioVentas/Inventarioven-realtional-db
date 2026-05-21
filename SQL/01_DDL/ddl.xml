@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+    http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.0.xsd">
+
+    <!-- ===================================================== -->
+    <!-- SCHEMAS -->
+    <!-- ===================================================== -->
+
+    <changeSet id="ddl-01" author="jhon">
+        <sqlFile
+            path="01_schemas/create_schemas.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+
+    <!-- ===================================================== -->
+    <!-- TABLES -->
+    <!-- ===================================================== -->
+
+    <changeSet id="ddl-02" author="jhon">
+        <sqlFile
+            path="02_tables/01_security_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-03" author="jhon">
+        <sqlFile
+            path="02_tables/02_user_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-04" author="jhon">
+        <sqlFile
+            path="02_tables/03_customer_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-05" author="jhon">
+        <sqlFile
+            path="02_tables/04_product_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-06" author="jhon">
+        <sqlFile
+            path="02_tables/05_supplier_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-07" author="jhon">
+        <sqlFile
+            path="02_tables/06_inventory_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-08" author="jhon">
+        <sqlFile
+            path="02_tables/07_purchase_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-09" author="jhon">
+        <sqlFile
+            path="02_tables/08_sale_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-10" author="jhon">
+        <sqlFile
+            path="02_tables/09_rh_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-11" author="jhon">
+        <sqlFile
+            path="02_tables/10_report_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-12" author="jhon">
+        <sqlFile
+            path="02_tables/11_audit_table.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+
+    <!-- ===================================================== -->
+    <!-- FUNCTIONS -->
+    <!-- ===================================================== -->
+
+    <changeSet id="ddl-13" author="jhon">
+        <sqlFile
+            path="03_functions/audit_user_function.sql"
+            relativeToChangelogFile="true"
+            splitStatements="false"
+            stripComments="false"/>
+    </changeSet>
+
+    <changeSet id="ddl-14" author="jhon">
+        <sqlFile
+            path="03_functions/audit_product_function.sql"
+            relativeToChangelogFile="true"
+            splitStatements="false"
+            stripComments="false"/>
+    </changeSet>
+
+    <changeSet id="ddl-15" author="jhon">
+        <sqlFile
+            path="03_functions/audit_sale_function.sql"
+            relativeToChangelogFile="true"
+            splitStatements="false"
+            stripComments="false"/>
+    </changeSet>
+
+    <changeSet id="ddl-16" author="jhon">
+        <sqlFile
+            path="03_functions/audit_inventory_function.sql"
+            relativeToChangelogFile="true"
+            splitStatements="false"
+            stripComments="false"/>
+    </changeSet>
+
+
+    <!-- ===================================================== -->
+    <!-- TRIGGERS -->
+    <!-- ===================================================== -->
+
+    <changeSet id="ddl-17" author="jhon">
+        <sqlFile
+            path="04_triggers/audit_user_trigger.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-18" author="jhon">
+        <sqlFile
+            path="04_triggers/audit_product_trigger.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-19" author="jhon">
+        <sqlFile
+            path="04_triggers/audit_sale_trigger.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="ddl-20" author="jhon">
+        <sqlFile
+            path="04_triggers/audit_inventory_trigger.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+</databaseChangeLog>

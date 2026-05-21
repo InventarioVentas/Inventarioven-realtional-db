@@ -1,0 +1,5 @@
+CREATE TRIGGER trg_audit_user
+AFTER INSERT OR UPDATE OR DELETE
+ON security.user
+FOR EACH ROW
+EXECUTE FUNCTION audit.audit_user();

@@ -1,0 +1,5 @@
+CREATE TRIGGER trg_audit_sale
+AFTER INSERT OR UPDATE OR DELETE
+ON sales.sale
+FOR EACH ROW
+EXECUTE FUNCTION audit.audit_sale();

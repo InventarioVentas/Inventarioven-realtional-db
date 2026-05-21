@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+    http://www.liquibase.org/xml/ns/dbchangelog
+    http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.0.xsd">
+
+    <!-- ===================================================== -->
+    <!-- INSERTS -->
+    <!-- ===================================================== -->
+
+    <changeSet id="dml-01" author="jhon">
+        <sqlFile
+            path="01_inserts/01_security.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-02" author="jhon">
+        <sqlFile
+            path="01_inserts/02_users.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-03" author="jhon">
+        <sqlFile
+            path="01_inserts/03_customer.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-04" author="jhon">
+        <sqlFile
+            path="01_inserts/04_product.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-05" author="jhon">
+        <sqlFile
+            path="01_inserts/05_supplier.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-06" author="jhon">
+        <sqlFile
+            path="01_inserts/06_inventory.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-07" author="jhon">
+        <sqlFile
+            path="01_inserts/07_purchase.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-08" author="jhon">
+        <sqlFile
+            path="01_inserts/08_sale.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-09" author="jhon">
+        <sqlFile
+            path="01_inserts/09_rh.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+    <changeSet id="dml-10" author="jhon">
+        <sqlFile
+            path="01_inserts/10_report.sql"
+            relativeToChangelogFile="true"/>
+    </changeSet>
+
+</databaseChangeLog>
